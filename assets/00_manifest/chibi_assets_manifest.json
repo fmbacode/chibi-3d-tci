@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": {
+    "id": "trees-chibi-3d-studio",
+    "name": "TREES Chibi 3D Studio",
+    "description": "Repository aset karakter chibi 3D modular untuk aplikasi web Three.js.",
+    "runtime": "Three.js",
+    "assetPathsAreRelativeTo": "repository-root"
+  },
+  "models": {
+    "baseBody": {
+      "id": "chibi-adventurer-base",
+      "name": "Chibi Adventurer Character",
+      "file": "chibi-adventurer-character.glb",
+      "path": "./assets/01_base_body/chibi-adventurer-character.glb",
+      "format": "glb",
+      "source": "Mint Modeler export supplied for this project",
+      "status": "active-base-mesh",
+      "meshStructure": "merged-mesh",
+      "customizationNotes": [
+        "Current customizer divides visible color regions procedurally from the merged mesh and its UV texture.",
+        "Hair, outfit, shoe, accessory, and animation folders are prepared for future separately swappable assets.",
+        "For true modular part replacement and animation, export independent mesh objects and a rigged skeleton from the 3D authoring tool."
+      ],
+      "redistribution": "Confirm the source asset's redistribution rights before making the repository public."
+    },
+    "variants": [
+      {
+        "id": "chibi-adventurer-reference-palette",
+        "name": "Reference palette variant",
+        "file": "chibi-adventurer-reference-palette.glb",
+        "path": "./assets/01_base_body/variants/chibi-adventurer-reference-palette.glb",
+        "format": "glb",
+        "role": "optional-precolored-variant"
+      }
+    ]
+  },
+  "modularAssets": {
+    "hair": [],
+    "outfits": {
+      "tops": [],
+      "bottoms": []
+    },
+    "shoes": [],
+    "texturesPBR": [],
+    "animations": [],
+    "accessories": []
+  },
+  "assetEntryExample": {
+    "id": "unique-asset-id",
+    "name": "Human readable asset name",
+    "file": "asset-file.glb",
+    "path": "./assets/02_hair/asset-file.glb",
+    "format": "glb",
+    "category": "hair",
+    "tags": [
+      "blonde",
+      "spiky"
+    ],
+    "status": "ready"
+  }
+}
